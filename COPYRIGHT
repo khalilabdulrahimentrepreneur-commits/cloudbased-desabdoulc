@@ -1,0 +1,45 @@
+# Dual Copyright Notice
+========================
+
+## DEVKHALIL (Khalil Abdulrahim)
+Copyright (c) 2024-2026 Khalil Abdulrahim
+
+**Contributions:**
+- Core architecture and system design
+- Backend infrastructure
+- API development and integration
+- Database management
+- Deployment and DevOps
+- Project leadership and coordination
+
+**License:** MIT License (see LICENSE-DEVKHALIL)
+
+---
+
+## BAM
+Copyright (c) 2024-2026 BAM
+
+**Contributions:**
+- Frontend development and UI/UX
+- User interface design
+- Client-side features
+- Documentation and guides
+- Testing and quality assurance
+- Community support
+
+**License:** [To be specified - pending clarification]
+
+---
+
+## Shared Responsibility
+Both entities work collaboratively on this project while maintaining separate
+copyright over their respective contributions. Each contributor retains full
+ownership and licensing rights over their work.
+
+For questions regarding specific contributions or licensing, please contact:
+- DEVKHALIL (Khalil Abdulrahim) - Core Backend
+- BAM - Frontend & Design
+
+## Third-Party Licenses
+This project may include third-party libraries and components. 
+Please see the NOTICE file for third-party license information.
