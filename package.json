@@ -1,0 +1,43 @@
+{
+  "name": "weather-dashboard",
+  "version": "1.0.0",
+  "description": "A modern, responsive weather dashboard with real-time data from OpenWeatherMap API",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "weather",
+    "dashboard",
+    "openweathermap",
+    "forecast",
+    "real-time",
+    "responsive"
+  ],
+  "author": "DEVKHALIL (Khalil Abdulrahim), BAM",
+  "license": "MIT (DEVKHALIL)",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "axios": "^1.4.0",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^6.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.42.0",
+    "prettier": "^2.8.8"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
